@@ -105,10 +105,7 @@ pi-lte-reader-bridge/
 ### 2. Clone & Install
 
 ```bash
-git clone <your-repo-url> pi-lte-reader-bridge
-cd pi-lte-reader-bridge
-chmod +x install.sh uninstall.sh
-sudo ./install.sh
+git clone https://github.com/Mohammed-H-Faruki/pi-lte-reader-bridge.git ~/pi-lte-reader-bridge && cd ~/pi-lte-reader-bridge && chmod +x install.sh uninstall.sh && sudo ./install.sh
 ```
 
 During interactive setup, `install.sh` prompts for:
